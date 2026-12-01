@@ -1,5 +1,5 @@
 #
-# Author: Lars B. Rollik <lars@rollik.me>
+# Author: Lars B. Rollik <code@rollik.me>
 # License: BSD 3-Clause
 import warnings
 
