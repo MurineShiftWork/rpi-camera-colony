@@ -84,11 +84,11 @@ Add an additional output via network video stream directly from the main `config
 [controllers]
     [[camera_red_60]]
         description = "back view"
-        address = "192.168.0.22"
+        address = "192.0.2.22"
 
         # Network stream setup:
         stream_video = True
-        stream_address = "192.168.0.22"
+        stream_address = "192.0.2.22"
         stream_port = 8001
 
 # ...
@@ -481,4 +481,4 @@ pip install --upgrade rpi_camera_colony[rpi]
 ```
 
 ---
-Version: "1.1.0"
+Version: "1.1.1"
